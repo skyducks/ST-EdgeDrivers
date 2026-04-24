@@ -1,1 +1,1 @@
-# ST-edge-drivers
+# SmartThings Edge Drivers
